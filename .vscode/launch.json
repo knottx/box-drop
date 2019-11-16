@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Box Drop (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173/box-drop/",
+      "webRoot": "${workspaceFolder}",
+      "pathMapping": { "/box-drop/": "${workspaceFolder}/" },
+      "preLaunchTask": "vite: dev",
+      "postDebugTask": "vite: stop"
+    },
+    {
+      "name": "Debug Box Drop (Chrome, phone size)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173/box-drop/",
+      "webRoot": "${workspaceFolder}",
+      "pathMapping": { "/box-drop/": "${workspaceFolder}/" },
+      "runtimeArgs": ["--window-size=420,900"],
+      "preLaunchTask": "vite: dev",
+      "postDebugTask": "vite: stop"
+    },
+    {
+      "name": "Debug unit tests",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["--test"],
+      "args": ["${workspaceFolder}/test/rules.test.js"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}

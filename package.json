@@ -1,0 +1,16 @@
+{
+  "name": "box-drop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Box Drop — tap to drop cardboard boxes from a crane and stack them as high as you can.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
